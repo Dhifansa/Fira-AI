@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'FIRA — Financial Intelligence & Recommendation Assistant',
-  description: 'Asisten keuangan pribadi untuk memahami, mengelola, dan merencanakan kondisi finansial.',
+  title: 'FIRA: Pencatatan Kas, Evaluasi Pengeluaran, dan Simulasi Keuangan Pribadi',
+  description: 'Aplikasi web buku kas pribadi untuk mencatat transaksi, mengatur pagu anggaran, mengaudit langganan, dan menguji simulasi keuangan.',
   icons: {
     icon: '/FIRA-Logo-Full-Vector.svg',
   },

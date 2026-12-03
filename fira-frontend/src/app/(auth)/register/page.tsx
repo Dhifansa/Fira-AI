@@ -43,7 +43,7 @@ export default function RegisterPage() {
         });
       }
 
-      router.push('/');
+      router.push('/dashboard');
     } catch (err) {
       setErrorMsg(
         err instanceof Error ? err.message : 'Gagal mendaftarkan akun FIRA.'

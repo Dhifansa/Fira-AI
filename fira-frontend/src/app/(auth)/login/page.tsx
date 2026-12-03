@@ -28,7 +28,7 @@ export default function LoginPage() {
         email: email.trim(),
         password,
       });
-      router.push('/');
+      router.push('/dashboard');
     } catch (err) {
       setErrorMsg(
         err instanceof Error ? err.message : 'Gagal masuk ke akun FIRA.'

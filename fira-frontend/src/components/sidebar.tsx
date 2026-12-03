@@ -65,7 +65,7 @@ export function Sidebar() {
   };
 
   const menuUtama = [
-    { label: "Dashboard", href: "/", icon: LayoutDashboard },
+    { label: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
     { label: "Transaksi", href: "/transactions", icon: Receipt },
     { label: "Budgeting", href: "/budgeting", icon: Wallet },
     { label: "Financial Goals", href: "/financial-goals", icon: Target },
@@ -144,7 +144,7 @@ export function Sidebar() {
           </div>
         </div>
         <Link
-          href={user ? "/" : "/login"}
+          href={user ? "/dashboard" : "/login"}
           className="nav-link"
           style={{ width: "100%", border: 0, background: "transparent" }}
         >

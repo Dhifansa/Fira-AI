@@ -45,7 +45,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <Bell size={18} />
             </button>
             <Link
-              href={user ? "/" : "/login"}
+              href={user ? "/dashboard" : "/login"}
               className="avatar"
               title={user ? `${user.name} (${user.email})` : "Masuk ke FIRA"}
             >
